@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏥 MedAI Pro
+# 🏥 MedAI Pro 
 ### AI-Powered Medical Imaging & Clinical Risk Prediction Platform
 
 [![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-HuggingFace-orange?style=for-the-badge)](https://huggingface.co/spaces/Yatharthnagpal/MedAI)
